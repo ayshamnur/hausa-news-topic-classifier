@@ -1,0 +1,48 @@
+{
+  "headline": {
+    "MLP": {
+      "ours_weighted_f1": 80.7,
+      "paper_weighted_f1": 80.4,
+      "accuracy": 80.8,
+      "macro_f1": 79.6,
+      "train_seconds": 8.1
+    },
+    "NaiveBayes": {
+      "ours_weighted_f1": 76.6,
+      "paper_weighted_f1": 76.6,
+      "accuracy": 76.5,
+      "macro_f1": 75.3,
+      "train_seconds": 0.0
+    },
+    "XGBoost": {
+      "ours_weighted_f1": 76.2,
+      "paper_weighted_f1": 77.4,
+      "accuracy": 76.3,
+      "macro_f1": 74.5,
+      "train_seconds": 3.3
+    }
+  },
+  "headline_text": {
+    "MLP": {
+      "ours_weighted_f1": 86.4,
+      "paper_weighted_f1": 86.7,
+      "accuracy": 86.5,
+      "macro_f1": 85.2,
+      "train_seconds": 49.1
+    },
+    "NaiveBayes": {
+      "ours_weighted_f1": 86.0,
+      "paper_weighted_f1": 85.3,
+      "accuracy": 85.9,
+      "macro_f1": 84.8,
+      "train_seconds": 0.0
+    },
+    "XGBoost": {
+      "ours_weighted_f1": 84.4,
+      "paper_weighted_f1": 84.7,
+      "accuracy": 84.6,
+      "macro_f1": 82.9,
+      "train_seconds": 17.9
+    }
+  }
+}

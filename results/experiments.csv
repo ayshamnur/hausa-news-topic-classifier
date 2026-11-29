@@ -1,0 +1,13 @@
+dataset,feature,classifier,backend,params,accuracy,weighted_f1,std_weighted_f1,macro_f1,precision,recall,train_seconds,infer_ms_per_doc
+masakhanews,c-TF-IDF,SVM,"c-TF-IDF (word 1-2 grams, BERTopic ClassTfidfTransformer)","kernel=linear, C=1",88.85,88.76,0.0,87.58,88.9,88.85,110.41,2.43
+masakhanews,c-TF-IDF,FastKAN,"c-TF-IDF (word 1-2 grams, BERTopic ClassTfidfTransformer)","[100-32-7], 4 RBF grids, dropout 0.3, wd 0.01, 3 seeds",86.81,86.7,0.42,85.4,86.77,86.81,18.58,0.0
+masakhanews,BERTopic,SVM,BERTopic + Model2Vec minishlab/potion-multilingual-128M,"kernel=rbf, C=10",87.13,86.88,0.0,85.59,86.9,87.13,227.86,0.22
+masakhanews,BERTopic,FastKAN,BERTopic + Model2Vec minishlab/potion-multilingual-128M,"[296-128-7], 4 RBF grids, dropout 0.5, wd 0.1, 3 seeds",87.07,86.92,0.46,85.55,86.99,87.07,233.27,0.01
+masakhanews,Model2Vec (Potion),SVM,Model2Vec minishlab/potion-multilingual-128M,"kernel=rbf, C=10",86.19,86.07,0.0,85.04,86.2,86.19,14.05,0.16
+masakhanews,Model2Vec (Potion),FastKAN,Model2Vec minishlab/potion-multilingual-128M,"[256-128-7], 4 RBF grids, dropout 0.5, wd 0.1, 3 seeds",85.24,85.04,0.37,83.96,85.13,85.24,19.93,0.01
+voa,c-TF-IDF,SVM,"c-TF-IDF (word 1-2 grams, BERTopic ClassTfidfTransformer)","kernel=linear, C=1",79.38,79.41,0.0,78.91,79.73,79.38,5.53,0.13
+voa,c-TF-IDF,FastKAN,"c-TF-IDF (word 1-2 grams, BERTopic ClassTfidfTransformer)","[100-32-5], 4 RBF grids, dropout 0.3, wd 0.01, 3 seeds",77.49,77.57,0.2,76.66,78.04,77.49,5.74,0.0
+voa,BERTopic,SVM,BERTopic + Model2Vec minishlab/potion-multilingual-128M,"kernel=linear, C=10",74.57,74.68,0.0,74.1,74.82,74.57,57.89,0.1
+voa,BERTopic,FastKAN,BERTopic + Model2Vec minishlab/potion-multilingual-128M,"[307-128-5], 4 RBF grids, dropout 0.5, wd 0.1, 3 seeds",74.97,74.82,0.95,73.98,76.45,74.97,65.36,0.01
+voa,Model2Vec (Potion),SVM,Model2Vec minishlab/potion-multilingual-128M,"kernel=rbf, C=10",75.43,75.39,0.0,73.74,75.63,75.43,15.86,0.3
+voa,Model2Vec (Potion),FastKAN,Model2Vec minishlab/potion-multilingual-128M,"[256-128-5], 4 RBF grids, dropout 0.5, wd 0.1, 3 seeds",73.42,73.51,1.06,72.37,73.93,73.42,20.07,0.01

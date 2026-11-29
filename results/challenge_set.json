@@ -1,0 +1,38 @@
+[
+ {
+  "feature": "BERTopic",
+  "classifier": "FastKAN",
+  "accuracy": 91.4,
+  "weighted_f1": 91.6
+ },
+ {
+  "feature": "BERTopic",
+  "classifier": "SVM",
+  "accuracy": 82.9,
+  "weighted_f1": 82.8
+ },
+ {
+  "feature": "Model2Vec",
+  "classifier": "FastKAN",
+  "accuracy": 88.6,
+  "weighted_f1": 88.8
+ },
+ {
+  "feature": "Model2Vec",
+  "classifier": "SVM",
+  "accuracy": 85.7,
+  "weighted_f1": 85.7
+ },
+ {
+  "feature": "c-TF-IDF",
+  "classifier": "FastKAN",
+  "accuracy": 91.4,
+  "weighted_f1": 91.9
+ },
+ {
+  "feature": "c-TF-IDF",
+  "classifier": "SVM",
+  "accuracy": 91.4,
+  "weighted_f1": 91.2
+ }
+]
